@@ -1,0 +1,13 @@
+{
+  "name": "fourfold",
+  "version": "1.0.0",
+  "description": "Connect Four in the browser against an alpha-beta search engine with a transposition table and live analysis",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve . || python3 -m http.server 8000",
+    "bench": "node tools/bench.js"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}

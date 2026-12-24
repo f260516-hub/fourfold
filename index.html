@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fourfold: Connect Four with a search engine</title>
+<meta name="description" content="Play Connect Four against an alpha-beta search engine with a transposition table, live analysis and hints.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Fourfold</h1>
+  <p class="tag">Connect Four against an alpha-beta search engine</p>
+</header>
+<main>
+  <section class="game">
+    <div id="status" class="status" aria-live="polite">Your move</div>
+    <div id="board" class="board" role="grid" aria-label="Connect Four board"></div>
+    <div id="hints" class="hints" aria-hidden="true"></div>
+    <div class="buttons">
+      <button id="new">New game</button>
+      <button id="undo">Undo</button>
+      <button id="hint">Hint</button>
+      <button id="swap">Let engine start</button>
+    </div>
+  </section>
+  <aside class="panel">
+    <label>Difficulty
+      <select id="level">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard" selected>Hard</option>
+        <option value="expert">Expert</option>
+      </select>
+    </label>
+    <h2>Engine</h2>
+    <dl class="stats">
+      <dt>Depth reached</dt><dd id="s-depth">-</dd>
+      <dt>Positions searched</dt><dd id="s-nodes">-</dd>
+      <dt>Speed</dt><dd id="s-nps">-</dd>
+      <dt>Engine thinks</dt><dd id="s-eval">-</dd>
+    </dl>
+    <h2>Score</h2>
+    <p><span class="dot p1"></span> You <b id="w1">0</b> &nbsp; <span class="dot p2"></span> Engine <b id="w2">0</b> &nbsp; Draws <b id="wd">0</b></p>
+    <h2>Moves</h2>
+    <p id="moves" class="moves">-</p>
+    <p class="small">Keyboard: press 1 to 7 to drop a disc.</p>
+  </aside>
+</main>
+<footer>MIT licensed. <a href="https://github.com/f260516-hub/fourfold">Source on GitHub</a></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
